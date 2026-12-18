@@ -1,0 +1,59 @@
+﻿Created By Exterro® FTK® Imager 8.3.1.6 
+
+Case Information: 
+Case Number: FSCS727-001
+Evidence Number: EV-001
+Unique description: Acquiring a USB image
+Examiner: Mimi Orngu
+Notes: Image type : dd
+Encrypted Password : N/A
+
+Computer Name: DESKTOP-NCSPAGC
+Windows Edition: Windows 11 Home
+Windows Version: Microsoft Windows 6.3.26200.9457
+OS build: 6.3.26200
+Processor: 12th Gen Intel(R) Core(TM) i3-1215U
+Installed RAM: 20 GB
+
+--------------------------------------------------------------
+
+Information for C:\Users\Mimi\Documents\CIP-B102-Lab4-Evidence\usb_image:
+
+Physical Evidentiary Item (Source) Information:
+  [Device Info]
+    Source Type: Physical
+  [Drive Geometry]
+    Cylinders: 3,740
+    Tracks per Cylinder: 255
+    Sectors per Track: 63
+    Bytes per Sector: 512
+    Sector Count: 60,088,320
+  [Physical Drive Information]
+    Drive Model:  USB  SanDisk 3.2Gen1 USB Device
+    Drive Serial Number: 0901dcbaba04e5631ae3
+    Drive Interface Type: USB
+    Removable drive: True
+    Source data size: 29340 MB
+    Sector count:    60088320
+  [Computed Hashes]
+    MD5 Hash:    f84d7b9694b5378a2f969983da74b9b4
+    SHA1 Hash:   88e3f5c7643068560f9eec29603204c88256ba62
+
+Verification Definitions:
+  Computed hash: The hash calculated of the source media during the creation or verify process
+  Stored verification hash: The hash calculated during image acquisition and stored inside the image
+  Report hash: The hash calculated during image acquisition and stored in the image summary report
+
+Image Information:
+  Acquisition started:   Mon Dec 14 20:33:12 2026 (2026-12-14T19:33:12Z)
+  Acquisition finished:  Mon Dec 14 20:42:06 2026 (2026-12-14T19:42:06Z)
+  Segment list:
+    C:\Users\Mimi\Documents\CIP-B102-Lab4-Evidence\usb_image.001
+
+Image Verification Results:
+  Verification started:  Mon Dec 14 20:42:06 2026 (2026-12-14T19:42:06Z)
+  Verification finished: Mon Dec 14 20:42:57 2026 (2026-12-14T19:42:57Z)
+  MD5 - Computed hash:             f84d7b9694b5378a2f969983da74b9b4 : verified
+  MD5 - Report hash:               f84d7b9694b5378a2f969983da74b9b4 : verified
+  SHA1 - Computed hash:            88e3f5c7643068560f9eec29603204c88256ba62 : verified
+  SHA1 - Report hash:              88e3f5c7643068560f9eec29603204c88256ba62 : verified
